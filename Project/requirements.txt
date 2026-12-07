@@ -1,0 +1,14 @@
+matplotlib
+numpy
+pandas
+ipykernel
+seaborn
+shiny
+contextily
+Jinja2
+statsmodels
+openpyxl
+plotly
+nbformat
+shinywidgets
+sympy
