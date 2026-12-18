@@ -124,10 +124,10 @@ For evaluating the model, the Root Mean Squared Error will be calculated. This h
 |---|---|
 |Leave one out $\rightarrow$ 5 fold CV with 10 Repeats| Small dataset
 |$\sqrt{\mu \text{ Error}}^2  \rightarrow $|Cross validation highlighted weak predictive ability and the analysis focused on inference. CV MAE, Residuals and Q-Q plots were kept|
-|Added Residual and Q-Q Plots|Residuals and residual analysis were added to check distribution of errors. This helped to confirm or deny errors of skew in the predictions|
+|Added Residual and Q-Q Plots|Residuals and residual analysis were added to assess predictions errors and assess the normality of the residuals. Evidence of normality was $\text{mixed}^\dagger$|
 
->
-> - The model was evaluated using MAE and Cross-Validated $r^2$ 
+$^\dagger$ Evidence is shown in `Analysisy.ipynb` under the (without city) OLS Regression Analysis and in `Model.ipynb`
+
 
 
 
